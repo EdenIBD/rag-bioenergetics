@@ -1,0 +1,598 @@
+[
+  {
+    "query": "Which enzyme converts pregnenolone into progesterone?",
+    "pages": [
+      "Pregnenolone",
+      "Progesterone",
+      "Steroidogenesis"
+    ],
+    "term_groups": [
+      [
+        "dehydrogenase",
+        "3β-hydroxysteroid",
+        "3β-HSD"
+      ],
+      [
+        "pregnenolone"
+      ]
+    ],
+    "relevant": [
+      "Pregnenolone::20"
+    ]
+  },
+  {
+    "query": "What enzyme converts T4 into T3?",
+    "pages": [
+      "Triiodothyronine",
+      "Thyroid_hormones",
+      "Hypothyroidism"
+    ],
+    "term_groups": [
+      [
+        "deiodinase",
+        "deiodinat"
+      ],
+      [
+        "T4",
+        "thyroxine"
+      ]
+    ],
+    "relevant": [
+      "Hypothyroidism::37",
+      "Hypothyroidism::38",
+      "Thyroid_hormones::3",
+      "Thyroid_hormones::52",
+      "Thyroid_hormones::69",
+      "Triiodothyronine::8",
+      "Triiodothyronine::9",
+      "Triiodothyronine::10",
+      "Triiodothyronine::11",
+      "Triiodothyronine::18",
+      "Triiodothyronine::19",
+      "Triiodothyronine::62",
+      "Triiodothyronine::63"
+    ]
+  },
+  {
+    "query": "What is the Bohr effect?",
+    "pages": [
+      "Bohr_effect"
+    ],
+    "term_groups": [
+      [
+        "Bohr effect"
+      ],
+      [
+        "oxygen"
+      ],
+      [
+        "affinity",
+        "dissociation",
+        "release"
+      ]
+    ],
+    "relevant": [
+      "Bohr_effect::0",
+      "Bohr_effect::1",
+      "Bohr_effect::2",
+      "Bohr_effect::10",
+      "Bohr_effect::16",
+      "Bohr_effect::25",
+      "Bohr_effect::38",
+      "Bohr_effect::43",
+      "Bohr_effect::44"
+    ]
+  },
+  {
+    "query": "How does carbon dioxide lower blood pH?",
+    "pages": [
+      "Bohr_effect",
+      "Hypercapnia"
+    ],
+    "term_groups": [
+      [
+        "carbonic acid",
+        "carbonic anhydrase"
+      ],
+      [
+        "pH"
+      ]
+    ],
+    "relevant": [
+      "Bohr_effect::2",
+      "Bohr_effect::3",
+      "Bohr_effect::19",
+      "Hypercapnia::51"
+    ]
+  },
+  {
+    "query": "Which enzyme converts testosterone into dihydrotestosterone?",
+    "pages": [
+      "Dihydrotestosterone",
+      "Testosterone"
+    ],
+    "term_groups": [
+      [
+        "5α-reductase"
+      ],
+      [
+        "dihydrotestosterone",
+        "DHT"
+      ],
+      [
+        "convert",
+        "catalyz",
+        "produced from",
+        "formation"
+      ]
+    ],
+    "relevant": [
+      "Dihydrotestosterone::1",
+      "Dihydrotestosterone::5",
+      "Dihydrotestosterone::6",
+      "Dihydrotestosterone::81",
+      "Testosterone::192",
+      "Testosterone::193",
+      "Testosterone::203",
+      "Testosterone::204",
+      "Testosterone::205",
+      "Testosterone::206"
+    ]
+  },
+  {
+    "query": "What is the rate-limiting step of steroidogenesis?",
+    "pages": [
+      "Steroidogenesis",
+      "Pregnenolone"
+    ],
+    "term_groups": [
+      [
+        "rate-limiting",
+        "StAR",
+        "side-chain cleavage",
+        "P450scc"
+      ],
+      [
+        "cholesterol"
+      ]
+    ],
+    "relevant": [
+      "Pregnenolone::16",
+      "Pregnenolone::17",
+      "Steroidogenesis::130"
+    ]
+  },
+  {
+    "query": "Which gland secretes cortisol?",
+    "pages": [
+      "Cortisol",
+      "Hypothalamic–pituitary–adrenal_axis"
+    ],
+    "term_groups": [
+      [
+        "adrenal cortex",
+        "zona fasciculata"
+      ],
+      [
+        "cortisol"
+      ],
+      [
+        "produced",
+        "secret",
+        "released",
+        "synthes"
+      ]
+    ],
+    "relevant": [
+      "Cortisol::0",
+      "Cortisol::1",
+      "Cortisol::95",
+      "Cortisol::96",
+      "Cortisol::97",
+      "Cortisol::98",
+      "Cortisol::131",
+      "Cortisol::132",
+      "Cortisol::133",
+      "Cortisol::134",
+      "Hypothalamic–pituitary–adrenal_axis::9",
+      "Hypothalamic–pituitary–adrenal_axis::10",
+      "Hypothalamic–pituitary–adrenal_axis::13",
+      "Hypothalamic–pituitary–adrenal_axis::16",
+      "Hypothalamic–pituitary–adrenal_axis::17"
+    ]
+  },
+  {
+    "query": "What hormone stimulates cortisol release?",
+    "pages": [
+      "Cortisol",
+      "Hypothalamic–pituitary–adrenal_axis"
+    ],
+    "term_groups": [
+      [
+        "ACTH",
+        "adrenocorticotropic"
+      ],
+      [
+        "cortisol"
+      ],
+      [
+        "stimulat",
+        "trigger",
+        "drives",
+        "in response to"
+      ]
+    ],
+    "relevant": [
+      "Cortisol::35",
+      "Cortisol::36",
+      "Cortisol::53",
+      "Cortisol::54",
+      "Cortisol::97",
+      "Cortisol::98",
+      "Cortisol::99",
+      "Cortisol::113",
+      "Cortisol::114",
+      "Cortisol::122",
+      "Cortisol::123",
+      "Cortisol::135",
+      "Cortisol::136",
+      "Cortisol::137",
+      "Hypothalamic–pituitary–adrenal_axis::9",
+      "Hypothalamic–pituitary–adrenal_axis::10",
+      "Hypothalamic–pituitary–adrenal_axis::13",
+      "Hypothalamic–pituitary–adrenal_axis::18",
+      "Hypothalamic–pituitary–adrenal_axis::19"
+    ]
+  },
+  {
+    "query": "What is the suprachiasmatic nucleus?",
+    "pages": [
+      "Circadian_rhythm"
+    ],
+    "term_groups": [
+      [
+        "suprachiasmatic"
+      ]
+    ],
+    "relevant": [
+      "Circadian_rhythm::91",
+      "Circadian_rhythm::142",
+      "Circadian_rhythm::170",
+      "Circadian_rhythm::171",
+      "Circadian_rhythm::201",
+      "Circadian_rhythm::202"
+    ]
+  },
+  {
+    "query": "What is basal metabolic rate?",
+    "pages": [
+      "Basal_metabolic_rate"
+    ],
+    "term_groups": [
+      [
+        "basal metabolic rate"
+      ],
+      [
+        "rest"
+      ],
+      [
+        "energy",
+        "expenditure"
+      ]
+    ],
+    "relevant": [
+      "Basal_metabolic_rate::0",
+      "Basal_metabolic_rate::5",
+      "Basal_metabolic_rate::6"
+    ]
+  },
+  {
+    "query": "How many ATP does glycolysis produce per glucose?",
+    "pages": [
+      "Glycolysis",
+      "Cellular_respiration"
+    ],
+    "term_groups": [
+      [
+        "ATP"
+      ],
+      [
+        "net gain",
+        "net yield",
+        "two ATP",
+        "2 ATP",
+        "net production"
+      ],
+      [
+        "glycolysis"
+      ]
+    ],
+    "relevant": [
+      "Cellular_respiration::26",
+      "Cellular_respiration::61",
+      "Cellular_respiration::62",
+      "Glycolysis::59",
+      "Glycolysis::60",
+      "Glycolysis::143",
+      "Glycolysis::144",
+      "Glycolysis::154",
+      "Glycolysis::205"
+    ]
+  },
+  {
+    "query": "Where does the citric acid cycle take place?",
+    "pages": [
+      "Cellular_respiration",
+      "Bioenergetics"
+    ],
+    "term_groups": [
+      [
+        "mitochond"
+      ],
+      [
+        "citric acid cycle",
+        "Krebs"
+      ]
+    ],
+    "relevant": [
+      "Cellular_respiration::9",
+      "Cellular_respiration::10",
+      "Cellular_respiration::15",
+      "Cellular_respiration::19",
+      "Cellular_respiration::30",
+      "Cellular_respiration::32",
+      "Cellular_respiration::33",
+      "Cellular_respiration::34",
+      "Cellular_respiration::39",
+      "Cellular_respiration::61"
+    ]
+  },
+  {
+    "query": "What causes hypothyroidism worldwide?",
+    "pages": [
+      "Hypothyroidism"
+    ],
+    "term_groups": [
+      [
+        "iodine"
+      ],
+      [
+        "deficien"
+      ]
+    ],
+    "relevant": [
+      "Hypothyroidism::1",
+      "Hypothyroidism::6",
+      "Hypothyroidism::7",
+      "Hypothyroidism::22",
+      "Hypothyroidism::29",
+      "Hypothyroidism::30",
+      "Hypothyroidism::47",
+      "Hypothyroidism::48",
+      "Hypothyroidism::78",
+      "Hypothyroidism::79",
+      "Hypothyroidism::80",
+      "Hypothyroidism::81",
+      "Hypothyroidism::137",
+      "Hypothyroidism::138"
+    ]
+  },
+  {
+    "query": "What is hypercapnia?",
+    "pages": [
+      "Hypercapnia"
+    ],
+    "term_groups": [
+      [
+        "hypercapnia"
+      ],
+      [
+        "carbon dioxide",
+        "CO2"
+      ],
+      [
+        "blood",
+        "arterial",
+        "partial pressure"
+      ]
+    ],
+    "relevant": [
+      "Hypercapnia::0",
+      "Hypercapnia::15",
+      "Hypercapnia::39",
+      "Hypercapnia::40",
+      "Hypercapnia::41",
+      "Hypercapnia::50",
+      "Hypercapnia::51",
+      "Hypercapnia::52",
+      "Hypercapnia::63",
+      "Hypercapnia::64",
+      "Hypercapnia::66"
+    ]
+  },
+  {
+    "query": "What is lipopolysaccharide made of?",
+    "pages": [
+      "Lipopolysaccharide"
+    ],
+    "term_groups": [
+      [
+        "lipid A"
+      ],
+      [
+        "O-antigen",
+        "O antigen",
+        "core"
+      ]
+    ],
+    "relevant": [
+      "Lipopolysaccharide::1",
+      "Lipopolysaccharide::14",
+      "Lipopolysaccharide::15",
+      "Lipopolysaccharide::21",
+      "Lipopolysaccharide::22",
+      "Lipopolysaccharide::23",
+      "Lipopolysaccharide::24",
+      "Lipopolysaccharide::33",
+      "Lipopolysaccharide::34",
+      "Lipopolysaccharide::67",
+      "Lipopolysaccharide::68"
+    ]
+  },
+  {
+    "query": "What is endotoxemia?",
+    "pages": [
+      "Lipopolysaccharide",
+      "Gut_flora"
+    ],
+    "term_groups": [
+      [
+        "endotoxemia",
+        "endotoxaemia"
+      ],
+      [
+        "endotoxin",
+        "LPS",
+        "lipopolysaccharide"
+      ]
+    ],
+    "relevant": [
+      "Gut_flora::196",
+      "Lipopolysaccharide::50",
+      "Lipopolysaccharide::94",
+      "Lipopolysaccharide::95",
+      "Lipopolysaccharide::105",
+      "Lipopolysaccharide::106",
+      "Lipopolysaccharide::107",
+      "Lipopolysaccharide::108",
+      "Lipopolysaccharide::118",
+      "Lipopolysaccharide::120",
+      "Lipopolysaccharide::121"
+    ]
+  },
+  {
+    "query": "Which fatty acids are polyunsaturated?",
+    "pages": [
+      "Polyunsaturated_fat"
+    ],
+    "term_groups": [
+      [
+        "linoleic",
+        "linolenic",
+        "omega-3",
+        "omega-6"
+      ],
+      [
+        "fatty acid"
+      ]
+    ],
+    "relevant": [
+      "Polyunsaturated_fat::1",
+      "Polyunsaturated_fat::4",
+      "Polyunsaturated_fat::5",
+      "Polyunsaturated_fat::7",
+      "Polyunsaturated_fat::9",
+      "Polyunsaturated_fat::20",
+      "Polyunsaturated_fat::21",
+      "Polyunsaturated_fat::24",
+      "Polyunsaturated_fat::25",
+      "Polyunsaturated_fat::26"
+    ]
+  },
+  {
+    "query": "What does the gut microbiota do for the host?",
+    "pages": [
+      "Gut_flora"
+    ],
+    "term_groups": [
+      [
+        "ferment",
+        "vitamin",
+        "immune system"
+      ],
+      [
+        "host"
+      ]
+    ],
+    "relevant": [
+      "Gut_flora::10",
+      "Gut_flora::11",
+      "Gut_flora::41",
+      "Gut_flora::42",
+      "Gut_flora::78",
+      "Gut_flora::100",
+      "Gut_flora::101",
+      "Gut_flora::145",
+      "Gut_flora::193",
+      "Gut_flora::194"
+    ]
+  },
+  {
+    "query": "What is progesterone's role in the menstrual cycle?",
+    "pages": [
+      "Progesterone"
+    ],
+    "term_groups": [
+      [
+        "menstrual",
+        "luteal",
+        "endometri"
+      ],
+      [
+        "progesterone"
+      ]
+    ],
+    "relevant": [
+      "Progesterone::0",
+      "Progesterone::26",
+      "Progesterone::27",
+      "Progesterone::28",
+      "Progesterone::29",
+      "Progesterone::89",
+      "Progesterone::90",
+      "Progesterone::96",
+      "Progesterone::127",
+      "Progesterone::129",
+      "Progesterone::130",
+      "Progesterone::131",
+      "Progesterone::132"
+    ]
+  },
+  {
+    "query": "How does thyroid hormone affect metabolic rate?",
+    "pages": [
+      "Thyroid_hormones",
+      "Basal_metabolic_rate",
+      "Hypothyroidism"
+    ],
+    "term_groups": [
+      [
+        "metabolic rate",
+        "metabolism"
+      ],
+      [
+        "thyroid"
+      ],
+      [
+        "increase",
+        "regulat",
+        "affect",
+        "raise"
+      ]
+    ],
+    "relevant": [
+      "Basal_metabolic_rate::130",
+      "Basal_metabolic_rate::140",
+      "Basal_metabolic_rate::141",
+      "Thyroid_hormones::0",
+      "Thyroid_hormones::1",
+      "Thyroid_hormones::8",
+      "Thyroid_hormones::9",
+      "Thyroid_hormones::10",
+      "Thyroid_hormones::27",
+      "Thyroid_hormones::28",
+      "Thyroid_hormones::72",
+      "Thyroid_hormones::78"
+    ]
+  }
+]

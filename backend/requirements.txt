@@ -1,0 +1,12 @@
+google-genai>=2.17
+qdrant-client>=1.19
+fastapi>=0.141
+uvicorn[standard]>=0.52
+python-dotenv>=1.2
+requests>=2.34
+sentence-transformers>=5.7   # cross-encoder reranker (pulls torch)
+
+# notebooks only
+pandas>=2.2
+matplotlib>=3.9
+jupyter>=1.1
